@@ -1,18 +1,21 @@
+
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Skills from './components/Skills';
 import Projects from './components/Projects';
 import Insights from './components/Insights';
-import Contact from './components/Contact';
 import FeaturedProjects from './components/FeaturedProjects';
+import Contact from './components/Contact';
 
 function App() {
   return (
     <>
+      <Navbar />
       <Hero />
-      <About />
+      <Skills />
+      <Projects />
       <FeaturedProjects />
-      <Experience />
+      <Insights />
       <Contact />
     </>
   );
