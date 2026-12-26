@@ -7,16 +7,13 @@ import Contact from './components/Contact';
 
 function App() {
   return (
-    <div className="min-h-screen bg-white font-sans text-gray-900 selection:bg-blue-100 selection:text-blue-900">
-      <Navbar />
-      <main>
-        <Hero />
-        <Skills />
-        <Projects />
-        <Insights />
-        <Contact />
-      </main>
-    </div>
+    <>
+      <Hero />
+      <About />
+      <FeaturedProjects />
+      <Experience />
+      <Contact />
+    </>
   );
 }
 
