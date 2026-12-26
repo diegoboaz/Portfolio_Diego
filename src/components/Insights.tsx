@@ -1,46 +1,71 @@
-import { Lightbulb, Database, Cloud, LineChart } from 'lucide-react';
+
+import {
+  Lightbulb,
+  Database,
+  Workflow,
+  Settings,
+  Code2
+} from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const insights = [
   {
-    icon: <Cloud size={24} />,
-    title: "DevOps como Fundamento",
-    description: "Em 5 anos, vi que o DevOps não é apenas ferramenta, é cultura. Docker e automação eliminam atritos entre o código e o ambiente de produção."
+    icon: <Workflow size={24} />,
+    title: "Sistemas Orientados ao Negócio",
+    description:
+      "Um sistema eficiente começa pelo entendimento do negócio. Levantar requisitos, compreender processos e traduzir necessidades em soluções tecnológicas é essencial para gerar valor às organizações."
   },
   {
     icon: <Database size={24} />,
-    title: "Engenharia de Dados",
-    description: "Construir pipelines de ETL eficientes e modelar dados corretamente transforma informação bruta em vantagem competitiva real."
+    title: "Dados como Base para Decisões",
+    description:
+      "A qualidade das informações influencia diretamente os resultados de uma empresa. SQL, bancos de dados e ferramentas de análise permitem transformar dados operacionais em informações relevantes para a gestão."
   },
   {
-    icon: <LineChart size={24} />,
-    title: "BI de Alto Nível",
-    description: "O uso avançado de DAX e Power Query permite extrair insights complexos de grandes volumes de dados, como os que gerenciei no setor logístico."
+    icon: <Settings size={24} />,
+    title: "Integração e Sustentação",
+    description:
+      "A tecnologia precisa funcionar de forma integrada e contínua. A sustentação de aplicações, a identificação de falhas e a integração entre sistemas são fundamentais para manter a eficiência operacional."
   },
   {
-    icon: <Lightbulb size={24} />,
-    title: "Sistemas do Zero (ERP)",
-    description: "Desenvolver ERPs do zero me deu a visão 360º de como as regras de negócio se conectam com a infraestrutura e a persistência de dados."
+    icon: <Code2 size={24} />,
+    title: "Desenvolvimento de Soluções",
+    description:
+      "A experiência com desenvolvimento de aplicações e sistemas ERP ampliou minha compreensão sobre regras de negócio, arquitetura, bancos de dados e construção de soluções alinhadas às necessidades dos usuários."
   }
 ];
 
 const Insights = () => {
   return (
-    <section id="insights" className="py-20 bg-slate-900 text-white overflow-hidden">
+    <section
+      id="insights"
+      className="py-20 bg-slate-900 text-white overflow-hidden"
+    >
       <div className="max-w-7xl mx-auto px-4 relative">
+
         <div className="absolute top-0 right-0 -translate-y-1/2 translate-x-1/2 w-96 h-96 bg-blue-600/10 rounded-full blur-[120px]"></div>
+
         <div className="absolute bottom-0 left-0 translate-y-1/2 -translate-x-1/2 w-96 h-96 bg-indigo-600/10 rounded-full blur-[120px]"></div>
 
         <div className="text-center mb-16 relative z-10">
-          <h2 className="text-3xl font-bold mb-4">Insights de Carreira</h2>
+          <span className="text-blue-400 text-sm font-bold uppercase tracking-widest">
+            Conhecimento e experiência
+          </span>
+
+          <h2 className="text-3xl lg:text-4xl font-bold mt-3 mb-4">
+            Minha Visão sobre Sistemas e Tecnologia
+          </h2>
+
           <p className="text-slate-400 max-w-2xl mx-auto">
-            Reflexões sobre 5 anos de atuação conectando tecnologia e resultados de negócio.
+            Reflexões construídas a partir da minha experiência com
+            análise, desenvolvimento, implantação e sustentação de
+            soluções tecnológicas em diferentes ambientes de negócio.
           </p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 relative z-10">
           {insights.map((insight, index) => (
-            <motion.div 
+            <motion.div
               key={index}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -51,19 +76,30 @@ const Insights = () => {
               <div className="text-blue-400 mb-6 bg-blue-500/10 w-fit p-4 rounded-2xl group-hover:scale-110 transition-transform">
                 {insight.icon}
               </div>
-              <h3 className="text-xl font-bold mb-4 text-white">{insight.title}</h3>
+
+              <h3 className="text-xl font-bold mb-4 text-white">
+                {insight.title}
+              </h3>
+
               <p className="text-slate-400 text-sm leading-relaxed">
                 {insight.description}
               </p>
             </motion.div>
           ))}
         </div>
-        
+
         <div className="mt-20 p-8 rounded-3xl bg-gradient-to-r from-blue-600/10 to-transparent border border-blue-500/20 max-w-4xl mx-auto text-center">
-          <p className="text-blue-200 italic">
-            "Acredito que o futuro do desenvolvimento está na convergência entre a eficiência do DevOps e a inteligência dos Dados."
+          <p className="text-blue-200 italic text-lg leading-relaxed">
+            "A tecnologia gera seu verdadeiro valor quando conecta
+            pessoas, processos e sistemas para resolver problemas reais
+            e produzir resultados consistentes."
           </p>
+
+          <span className="block mt-4 text-slate-400 text-sm font-medium">
+            Diego Boaz | Analista de Sistemas
+          </span>
         </div>
+
       </div>
     </section>
   );
